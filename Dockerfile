@@ -1,4 +1,4 @@
-FROM rust
+FROM public.ecr.aws/docker/library/rust
 RUN apt-get update 
 RUN apt-get install -y protobuf-compiler
 RUN apt-get install -y libssl-dev
